@@ -80,7 +80,7 @@ Mobile, ou smartphones, são dispositivos portáteis que integram a funcionalida
 
 ### 🌟 [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall)
 
-- Firewall leve que não exige conexão por VPN nem root, pode bloquear o acesso à internet de um ou múltiplos aplicativos diferentes ao mesmo tempo. Projetado para rodar com o Shizuku/ADB - melhor alternativa para o NetGuard.
+- Firewall projetado para rodar com o Shizuku/ADB, pode bloquear o acesso à internet de um ou múltiplos aplicativos diferentes ao mesmo tempo - melhor alternativa para o NetGuard.
 - [Resultados de segurança de URL](https://www.urlvoid.com/scan/github.com/)
 
 ### 🌟 [Shizuku](https://github.com/thedjchi/Shizuku)
