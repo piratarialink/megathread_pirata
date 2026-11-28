@@ -217,10 +217,15 @@ Esses são alguns sites para encontrar tradução PT-BR para seus jogos:
   
 ## 🌐 Jogos de navegador
 
+### 🌟 [Ported2Browser](https://ported2browser.com/?lang=pt)
+
+- Hub voltado a jogos triple A que foram portados para navegadores pela comunidade - alguns exigem uma GPU mais ou menos robusta.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/ported2browser.com/)
+
 ### 🌟 [Flashpoint Archive](https://flashpointproject.github.io/flashpoint-database/search/)
 
 - Projeto criado para preservar jogos e animações da web.
-  A maioria das animações são gringas, mas muitos games que faziam parte da antiga click jogos/ojogos estão presentes nesta lista.
+- A maioria das animações são gringas, mas muitos games que faziam parte da antiga click jogos/ojogos estão presentes nesta lista.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/flashpointproject.github.io/)
 
 ### 🌟 [CrazyGames](https://www.crazygames.com/)
