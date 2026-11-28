@@ -116,7 +116,7 @@ Ferramentas para ativação, userscripts, gerenciadores de download, assistentes
 
 ## ► Burladores de paywall
 
-- 🌟 [**Bypass Paywalls Clean**](https://x.com/Magnolia1234B) - Perfil no twitter que desenvolve uma extensão do Firefox para burlar paywalls.
+- 🌟 [**Bypass Paywalls Clean**](https://twstalker.com/Magnolia1234B) - Perfil no twitter que desenvolve uma extensão do Firefox para burlar paywalls.
 - [BrainlyBypassPaywall](https://gitlab.com/Dwyriel/Greasyfork-Scripts/-/tree/main/BrainlyBypassPaywall?ref_type=heads) - Reseta a contagem diária do Brainly para evadir o paywall de limite diário.
 - [Freedium](https://freedium.cfd/) - Remove paywall somente do Medium.
 - [Bypass paywalls - Método UA](https://www.reddit.com/r/Piracy/comments/eipv6v/any_way_to_bypass_news_sites_paywalls/fct20vp/) - Mude o User-Agent para o Google Bot.
@@ -223,12 +223,12 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 
 - 🌟 [**Stremio**](https://www.stremio.com/) - Gerenciador de biblioteca para múltiplos vídeos, com suporte a plugins para transmissão de diversas fontes de mídia, incluindo torrents. Confira também o subreddit [Stremio Addons](https://www.reddit.com/r/StremioAddons/), o [guia](https://www.reddit.com/r/StremioAddons/comments/cvmu80/guide_stremio_how_to_watch_together/) sobre como assistir juntos e o [guia](https://pirataria.link/guias/guia-stremio) básico de como usar Stremio. Sobre seeds, veja essa [nota](https://pirataria.link/outros/stremio).
 - 🌟 [**Stremio Desktop**](https://github.com/Zaarrg/stremio-desktop-v5/releases) - Este é um aplicativo de desktop para Stremio, desenvolvido com WebView2 e Qt6, permitindo que você aproveite a versão mais recente da [interface web](https://stremio.zarg.me/) com desempenho e funções aprimoradas.
-- 🌟 [**Plex Media Server**](https://www.plex.tv/) - Netflix auto-hospedado. Forneça seu próprio conteúdo e sirva-o em uma interface semelhante à Netflix, pode ser configurado com o UnRaid ou TrueNAS Scale.
+- **[Freemium]** [Plex Media Server](https://www.plex.tv/) - Netflix auto-hospedado. Forneça seu próprio conteúdo e sirva-o em uma interface semelhante à Netflix, pode ser configurado com o UnRaid ou TrueNAS Scale.
 - 🌟 [**Jellyfin Media Server**](https://jellyfin.org/) - Netflix auto-hospedado de código aberto. Forneça seu próprio conteúdo para outros usuários na mesma rede e sirva-o em uma interface semelhante à Netflix. [Guia](guias/jellyfin-arr.md)
-- [Plexamp](https://plexamp.com/) - Plex, mas para música. Disponível em versões para ios, mac, windows, linux e android.
+- **[Freemium]** [Plexamp](https://plexamp.com/) - Plex, mas para música. Disponível em versões para ios, mac, windows, linux e android.
 - **[Pago]** [Emby Media Server](https://emby.media/) - Uma espécie de netflix auto-hospedado, feito para entusiastas.
 - 🌟 [**Kodi**](https://kodi.tv/) - Centro de mídia de home theater. Hospeda seu próprio conteúdo ou adicione fontes de conteúdo online [Addons4Kodi](https://www.reddit.com/r/Addons4Kodi/).
-- [OSMC](https://osmc.tv/) - Centro de mídia de home theater. Fork do Kodi, fornece uma interface do usuário simples para Raspberry Pi e Apple TV.
+- [OSMC](https://osmc.tv/) - Centro de mídia de home theater. Fork do Kodi, fornece uma interface de usuário simples para Raspberry Pi e Apple TV.
 
 ## ► Gerenciadores de mídia / automação
 
@@ -253,7 +253,7 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 - [MKVToolNix](https://mkvtoolnix.download/downloads.html) - Pode combinar diferentes formatos de vídeo e gerar arquivos em formato .mkv com uma ou várias faixas de legenda e áudio.
 - [VLsub](https://github.com/opensubtitles/vlsub-opensubtitles-com) - Baixa legendas diretamente pelo vlc sem ter que abrir o site do opensubtitles.
 - 🌟 [**Tenacity**](https://tenacityaudio.org/) - O Tenacity é um novo fork do Audacity, este programa pode reduzir ruídos/barulho ambiente e garantir a autenticidade de transcodes FLAC através da análise de espectograma.
-- **[Pago]** [After Codecs](https://www.autokroma.com/AfterCodecs/Download#Changelog) - Acrescenta a opção de converter vídeos para MP4 no After Effects.
+- **[Trialware]** [After Codecs](https://www.autokroma.com/AfterCodecs/Download#Changelog) - Acrescenta a opção de converter vídeos para MP4 no After Effects.
 - [SubtitleEdit](https://github.com/SubtitleEdit/subtitleedit/releases) - Consegue ajustar o tempo e o fluxo de trabalho de legendas SRT de forma bastante competente.
 - [RVE](https://github.com/TNTwise/REAL-Video-Enhancer) - Interpolação de frame rate e otimização de vídeos inigualável feita em grande parte de maneira **offline** - continuação experimental do projeto relegado do Rife ESRGAN.
 - [eCut](http://eng.e-cut.ru/) - Plugin para otimizar o CorelDRAW Graphics Suite 2025/2026.
@@ -269,9 +269,9 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 **O gerenciador Free Download Manager é considerado riskware. O site oficial da aplicação distribuiu uma [versão do programa para Linux infectada por spyware durante anos.](https://www.bleepingcomputer.com/news/security/free-download-manager-site-redirected-linux-users-to-malware-for-years/) Não é mais seguro confiar no seu desenvolvedor.**
 :::
 
-- [Motrix Next](https://motrix-next.pages.dev/) - "Sucessor" do Motrix original, suporta download de uma gama de protocolos como o HTTP, FTP, BitTorrent, Magnet, etc.
+- [Motrix](https://motrix.app/) - Revival do projeto original paralisado, suporta o download de uma gama de protocolos como o HTTP, FTP, BitTorrent, Magnet, etc.
 - [Persepolis](https://persepolisdm.github.io/) - Um GUI para o aria2 com extensão disponível para integração via os browsers Librewolf e Firefox, mantido pela comunidade de software livre.
-- [JDownloader2](http://jdownloader.org/jdownloader) - É distinto dos demais gerenciadores de download porque suporta o download de hosts de links premium como o **NitroFlare** - apenas em situações que não exigem conta. Reúna e cole todos os links de um arquivo dividido em partes para baixá-lo.
+- [JDownloader2](https://jdownloader.org/jdownloader2) - É distinto dos demais gerenciadores de download porque suporta o download de hosts de links premium como o **NitroFlare** - apenas em situações que não exigem conta. Reúna e cole todos os links de um arquivo dividido em partes para baixá-lo.
 - **[Trialware]** [Internet Download Manager (IDM)](https://www.internetdownloadmanager.com/download.html) - Gerenciador de download pago que suporta o download de uma variedade de hosts de arquivo. Suporta download de vídeo de muitos sites. Use a avaliação gratuita e, quando a avaliação estiver chegando ao fim, simplesmente [faça isso](https://rentry.org/installidm).
 - [Brisk Download Manager](https://github.com/AminBhst/brisk) - Outro gerenciador de downloads muito bom, embora seja um pouco lento.
 - [pyLoad](https://pyload.net/) - Download manager leve escrito em python. Gerenciado por meio de uma interface de usuário da WEB.
