@@ -78,7 +78,7 @@ Mobile, ou smartphones, são dispositivos portáteis que integram a funcionalida
 - Fornece um perfil de trabalho (ambiente virtualizado que funciona como um segundo celular) para instalar e clonar apps de um jeito minimamente seguro.
 - [Resultados de segurança de URL](https://www.urlvoid.com/scan/github.com/)
 
-### 🔗 [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall)
+### 🌟 [ShizuWall](https://github.com/AhmetCanArslan/ShizuWall)
 
 - Firewall leve que não exige conexão por VPN nem root, pode bloquear o acesso à internet de um ou múltiplos aplicativos diferentes ao mesmo tempo. Projetado para rodar com o Shizuku/ADB - melhor alternativa para o NetGuard.
 - [Resultados de segurança de URL](https://www.urlvoid.com/scan/github.com/)
