@@ -33,11 +33,11 @@ A inviolabilidade do lar só pode ser excepcionada em casos de flagrante delito,
 
 ## Navegadores
 
-### [Librewolf](https://librewolf.net/)
+### [LibreWolf](https://librewolf.net/)
 
-O Librewolf é um navegador orientado para a privacidade baseado no Firefox. Habilita o recurso upstreamed do RFP pelo projeto Tor Uplift. Você mesmo pode fazer um fork do Librewolf e a partir daí gerar seu próprio navegador local + dependências (recomendado somente para usuários avançados).
+O LibreWolf é um navegador orientado para a privacidade baseado no Firefox que mantém o recurso upstreamed do RFP pelo projeto Tor Uplift ativo. Você mesmo pode fazer um fork do Librewolf e a partir daí gerar seu próprio navegador local + dependências (recomendado somente para usuários avançados).
 
-- Tecnologia Anti-Fingerprinting (Forte)
+- Tecnologia anti-fingerprinting (Forte)
 - Não é afiliado com a Mozilla Foundation
 - Sem telemetria (coleta de dados sobre o uso do usuário)
 
@@ -45,20 +45,15 @@ O Librewolf é um navegador orientado para a privacidade baseado no Firefox. Hab
 
 ### [IronFox](https://gitlab.com/ironfox-oss/IronFox)
 
-Procurando manter o legado do Mull Browser vivo, este software leve é o meio mais robusto e confiável de navegar na internet pelo Android, totalmente código aberto, sem anúncios e com a telemetria já desativada desde a primeira interação.
+Procurando manter o legado do Mull Browser vivo, este software é o meio mais sigiloso de se navegar na internet pelo Android, totalmente código aberto, sem anúncios e com a telemetria já desativada desde a primeira interação.
 
 - Personalizado com ênfase na privacidade
 - Hardening avançado contra Fingerprint
-
-:::info O [Fennec](https://f-droid.org/en/packages/org.mozilla.fennec_fdroid/) é outro derivado do firefox mobile para Android
-:::
-
-:::tip Para adicionar algumas extensões vá para: Configurações > Sobre o IronFox > Toque na logo do IronFox cinco vezes > Volte para o painel de configurações > Avançado > Instalar extensão a partir de arquivo. Isso funciona também em outros navegadores baseados no Gecko
-:::
+- uBlock Origin built-in
 
 ### [Ungoogled Chromium](https://github.com/ungoogled-software/ungoogled-chromium)
 
-Trata-se de um projeto open-source (código aberto), baseado em Chromium, mas sem manipulação do Google: remove os serviços e rastreamento do Google e telemetria.
+Trata-se de um projeto open-source (código aberto), baseado em Chromium, mas sem manipulação do Google: com os serviços de rastreamento do Google removidos.
 Todavia requer que o usuário configure de maneira manual, para uma privacidade ainda mais robusta.
 
 :::tip É fundamental que você use [isso](https://github.com/NeverDecaf/chromium-web-store)
@@ -77,6 +72,13 @@ O Cromite é para o Chrome/Brave o que o Librewolf é para o Firefox; fork do Ch
 
 ![Cromite](./images/cromite.png)
 
+### [Waterfox](https://www.waterfox.com/)
+
+Navegador que voltou a ser independente outra vez após ter passado um período problemático nas mãos da System1. Estável e personalizável, permite a instalação de extensões XUL por meio do Waterfox Classic, seguindo na direção contrária do Firefox Vanilla.
+
+:::info Disponível para Windows, Android e IOS
+:::
+
 ### [Helium](https://helium.computer/)
 
 Clone do ungoogled chromium feito pela equipe por trás do cobalt.tools com suporte nativo para extensões manifest V2 e funcionalidades adicionais como auto-updater e download automático de listas de filtro para o bloqueador de anúncios embutido. 
@@ -86,7 +88,7 @@ Clone do ungoogled chromium feito pela equipe por trás do cobalt.tools com supo
 
 ### [Mullvad Browser](https://mullvad.net/en/browser)
 
-O Navegador Mullvad é uma versão do Navegador Tor com as integrações do roteamento onion removidas, visando fornecer as tecnologias de anti-reconhecimento do Browser. Ele é gratuito e desenvolvido pelo Projeto Tor e distribuído pela Mullvad, e não requer o uso da VPN da Mullvad.
+O Navegador Mullvad é uma versão do Navegador Tor com as integrações do roteamento onion removidas, visando fornecer as tecnologias de anti-reconhecimento do Tor Browser. Ele é gratuito e desenvolvido pelo Projeto Tor e distribuído pela Mullvad.
 
 - Anti-Fingerprinting
 - Modo de navegação privada
@@ -167,8 +169,7 @@ O Pi-hole é uma solução de bloqueio de anúncios e filtragem de conteúdo bas
 
 O Thunderbird pode tornar a comunicação mais segura através do suporte integrado para proxy SOCKS5, DNS-over-HTTPS e criptografia de mensagens. Também oferece forte proteção para o seu provedor de e-mail favorito (seja ele IMAP ou POP3) e recursos avançados de privacidade como chat via protocolo XMPP ou IRC. Além disso, se destaca dos demais clientes de e-mail ao impedir a execução automática de scripts e imagens embutidas por padrão, resultando em um ambiente isolado e capaz de barrar o compartilhamento de malware em uma cadeia de dispositivos. 
 
-- Referência para outros projetos sem ligação com a Mozilla como o [Betterbird](https://www.betterbird.eu/), [Pelton](https://pelton.app/) e o [K-9 Mail](https://k9mail.app/).
-
+- Referência para outros projetos sem ligação com a Mozilla como o [Betterbird](https://www.betterbird.eu/) e o [Pelton](https://pelton.app/).
 
 ## Sistema Operacional Android
 
@@ -207,7 +208,7 @@ Melhores distros embarcadas com LUKS: **Debian** para servidores (recebe suporte
 
 ### [Nextcloud](https://nextcloud.com/)
 
-O Nextcloud é uma plataforma de colaboração e armazenamento em nuvem de código aberto, projetada para permitir que indivíduos e organizações gerenciem e compartilhem seus arquivos de forma segura e eficiente. Ele oferece uma ampla gama de recursos, incluindo armazenamento de arquivos, calendário, contatos, compartilhamento de documentos e colaboração em tempo real. O Nextcloud é altamente personalizável e pode ser instalado em **servidores locais ou em provedores de nuvem de terceiros**, oferecendo assim maior controle sobre os dados e garantindo conformidade com requisitos de segurança e privacidade.
+O Nextcloud é uma plataforma de colaboração e armazenamento em nuvem de código aberto, projetada para permitir que indivíduos e organizações gerenciem e compartilhem seus arquivos de forma segura e eficiente. Ele oferece uma ampla gama de recursos, incluindo armazenamento de arquivos, calendário, contatos, compartilhamento de documentos e colaboração em tempo real. O Nextcloud pode ser instalado em **servidores locais ou em provedores de nuvem de terceiros**, oferecendo assim maior controle sobre os dados e garantindo conformidade com requisitos de segurança e privacidade.
 
 ## Leitura recomendada
 
