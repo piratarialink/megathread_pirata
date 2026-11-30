@@ -19,12 +19,12 @@ Mobile, ou smartphones, são dispositivos portáteis que integram a funcionalida
 
 ### 🔗 [APK Editor Studio](https://qwertycube.com/apk-editor-studio/)
 
-- Ferramenta robusta e fácil de usar para engenharia reversa de APK.
+- Ferramenta robusta e fácil de usar voltada para a engenharia reversa de pacotes APK.
 - [Resultados de segurança de URL](https://www.urlvoid.com/scan/qwertycube.com/)
 
 ### 🌟 [App Manager](https://muntashirakon.github.io/AppManager/en/)
 
-- Gerenciador de pacotes do Android, oferece uma gama de recursos para usuários com ou sem root por meio do wireless debugging. Pode gerir permissões de apps, bloquear anúncios direto do componente-fonte e validar checksums.
+- Gerencia permissões de apps, bloqueia anúncios direto do componente-fonte e valida checksums. Pode ser utilizado por usuários com e sem root por meio de wireless debugging.
 - [Resultados de segurança de URL](https://www.urlvoid.com/scan/muntashirakon.github.io/)
 
 ### 🔗 [AntiSplit-M](https://github.com/AbdurazaaqMohammed/AntiSplit-M) 
