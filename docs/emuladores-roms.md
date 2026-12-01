@@ -54,7 +54,6 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 - Jogos de NES, SNES, Mega Drive, Game Boy, PlayStation, Nintendo 64, MSX, arcade e outros sistemas no navegador, também no celular; interface em português.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/retrogameslib.com/)
 
-
 ### 🌟 [**SSega**](https://www.ssega.com/)
 
 - Jogue todos os jogos clássicos SEGA Genesis/Mega Drive de 16 bits disponíveis online em seu navegador.
