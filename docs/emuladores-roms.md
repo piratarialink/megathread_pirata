@@ -55,8 +55,6 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/retrogameslib.com/)
 
 
-
-
 ### 🌟 [**SSega**](https://www.ssega.com/)
 
 - Jogue todos os jogos clássicos SEGA Genesis/Mega Drive de 16 bits disponíveis online em seu navegador.
