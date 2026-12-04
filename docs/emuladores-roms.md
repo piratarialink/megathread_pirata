@@ -26,7 +26,7 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🔗 [Classic games online](https://playclassic.games/)
 
-- Jogue os melhores jogos antigos de DOS e demais consoles nostálgicos direto de seu navegador.
+- Jogue os melhores jogos antigos de DOS e demais aparelhos nostálgicos direto de seu navegador.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/playclassic.games/)
 
 ### 🔗 [ClassicReload](https://classicreload.com/)
