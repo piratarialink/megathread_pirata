@@ -46,7 +46,7 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🔗 [Retro Games](https://retrogamesonline.io/)
 
-- Mantém a herança de numerosos videogames retrô de vários sistemas e géneros ainda viva.
+- Mantém a herança de numerosos videogames retrô de diversos sistemas e gêneros ainda viva.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/retrogamesonline.io/)
 
 ### 🔗 [Retro Games Lib](https://retrogameslib.com/)
@@ -73,7 +73,7 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
     
 ### 🔗 [ares](https://ares-emu.net/)
 
-- Emulador de código aberto e cross-platform que prioriza precisão e rapidez.
+- Emulador de código aberto e cross-platform que prioriza precisão e fluidez.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/ares-emu.net/)
   
 ### 🔗 [Lemuroid](https://f-droid.org/en/packages/com.swordfish.lemuroid/)
