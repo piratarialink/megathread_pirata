@@ -26,27 +26,27 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🔗 [Classic games online](https://playclassic.games/)
 
-- Jogue os melhores jogos antigos de DOS ou consoles antigos agora mesmo em seu navegador e traga boas lembranças.
+- Jogue os melhores jogos antigos de DOS e demais consoles nostálgicos direto de seu navegador.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/playclassic.games/)
 
 ### 🔗 [ClassicReload](https://classicreload.com/)
 
-- Jogos DOS no seu navegador graças à preservação de mais de 6.000 jogos antigos de abandonware retro.
+- Jogos DOS rodando nativamente no navegador graças à preservação de mais de 6.000 títulos abandonware.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/classicreload.com/)
 
 ### 🔗 [Free 80s Arcade](https://www.free80sarcade.com/)
 
-- Jogos online gratuitos do passado, como Atari, NES, Colecovision e Sega no seu navegador ou telefone.
+- Jogos online gratuitos do passado, como Atari, NES, Colecovision e Sega no seu navegador ou smartphone.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/free80sarcade.com/)
 
 ### 🔗 [RetroGames](https://www.retrogames.cz/)
 
-- Preserva os videogames das décadas de 1980 e 1990, desenvolvidos para consoles e plataformas que não estão mais disponíveis.
+- Videogames das décadas de 1980 e 1990, desenvolvidos para consoles e plataformas que não estão mais disponíveis.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/retrogames.cz/)
 
 ### 🔗 [Retro Games](https://retrogamesonline.io/)
 
-- Reconhece e mantém a herança de numerosos videogames retro de vários sistemas e géneros.
+- Mantém a herança de numerosos videogames retrô de vários sistemas e géneros ainda viva.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/retrogamesonline.io/)
 
 ### 🔗 [Retro Games Lib](https://retrogameslib.com/)
@@ -56,12 +56,12 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🌟 [**SSega**](https://www.ssega.com/)
 
-- Jogue todos os jogos clássicos SEGA Genesis/Mega Drive de 16 bits disponíveis online em seu navegador.
+- Todos os jogos clássicos de 16 bits do SEGA Genesis/Mega Drive disponíveis online em seu navegador.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/ssega.com/)
 
 ### 🔗 [webЯcade](https://www.webrcade.com/)
 
-- Em uma ampla variedade de plataformas, os jogos são executados nativamente no navegador, sob o controle de feeds de jogos baseados em nuvem.
+- Ampla variedade de plataformas, jogoteca baseada em homebrews hospedados na nuvem.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/webrcade.com/)
 
 ## 👾 Multissistema
@@ -73,7 +73,7 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
     
 ### 🔗 [ares](https://ares-emu.net/)
 
-- Emulador de código aberto e cross-platform que prioriza precisão e preservação.
+- Emulador de código aberto e cross-platform que prioriza precisão e rapidez.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/ares-emu.net/)
   
 ### 🔗 [Lemuroid](https://f-droid.org/en/packages/com.swordfish.lemuroid/)
@@ -83,17 +83,17 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🔗 [MAME](https://www.mamedev.org/)
 
-- Simulação de sistemas de jogos arcade em PCs de jogos e outros dispositivos de jogos.
+- Simulação de sistemas exclusivos para arcades da Capcom, SNK e GAELCO em PCs com arquitetura ARM e x64.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/www.mamedev.org/)
   
 ### 🔗 [Mednafen](https://mednafen.github.io/)
 
-- Emulador portátil baseado em argumentos que faz uso de OpenGL e SDL.
+- Emulador leve baseado em terminal de comando que faz uso da OpenGL e SDL.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/mednafen.github.io/)
   
 ### 🔗 [OpenEmu](https://openemu.org/) • MacOS
 
-- Adaptável e capaz de simular uma ampla gama de sistemas de videogame.
+- Softwre personalizável capaz de simular uma ampla gama de sistemas de videogame.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/openemu.org/)
   
 ## 📦 Microsoft
@@ -105,7 +105,7 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
   
 ### 🔗 [xemu](https://xemu.app/) • Xbox
 
-- Programa de código aberto que permite aos usuários jogar em todos os sistemas operacionais.
+- Programa de código aberto que permite aos usuários jogar títulos do XBOX clássico.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/xemu.app/)
 
 ### 🔗 [xenia](https://xenia.jp/download/) • Xbox 360
