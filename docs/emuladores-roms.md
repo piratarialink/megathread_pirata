@@ -187,7 +187,7 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🔗 [VisualBoyAdvance-M](https://vba-m.com/) • Game Boy + Advance
 
-- Emulador renomado, rápido, leve e simples focado em videogames portáteis.
+- Emulador renomado, rápido, leve e simples focado em videogames de bolso.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/vba-m.com/)
 
 ### 🔗 [yuzu](https://krakenfiles.com/view/xFdCTjoGjv/file.html)
@@ -209,22 +209,22 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 
 ### 🌟 [**Kega Fusion**](https://www.carpeludum.com/kega-fusion/) / [2](https://segaretro.org/Kega_Fusion) • Todos os consoles **lançados antes** do Sega Saturn
 
-- Uma enorme ênfase na precisão, altamente otimizado e funciona muito bem.
+- Uma enorme ênfase na precisão, emulador altamente otimizado que funciona muito bem.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/carpeludum.com/) / [2](https://www.urlvoid.com/scan/segaretro.org/)
 
 ### 🔗 [redream](https://redream.io/) • Dreamcast
 
-- Este pequeno pacote, com menos de 4 MB, pode criar uma experiência suave de 60 Hz.
+- Este pequeno pacote, com menos de 4 MB, pode renderizar obras primas do Dreamcast em 1080p ou 4K.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/redream.io/)
 
 ## ❓ Sony
 
-### 🔗 [DuckStation](https://www.duckstation.org/) • PlayStation 1
+### 🌟 [**DuckStation**](https://www.duckstation.org/) • PlayStation 1
 
 - Emulador de PS1 com ênfase em jogabilidade, velocidade e acessibilidade de longo prazo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/duckstation.org/)
 
-### 🌟 [**ePSXe**](https://www.epsxe.com/) • PlayStation 1
+### 🔗 [ePSXe](https://www.epsxe.com/) • PlayStation 1
 
 - Emulador incrível, rápido e fácil para quem deseja revisitar a jogoteca do PSX.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/epsxe.com/)
