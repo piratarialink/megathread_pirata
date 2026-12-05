@@ -51,6 +51,10 @@ Esporte refere-se à atividade física ou jogo, geralmente competitivo, que util
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/cxtv.com.br/)
 
+### 📺️ [Fute.plus](https://fute.plus/)
+
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/fute.plus/)
+
 ## 🏟 **Reprises**
 
 ### 🌟 [**VK Video**](https://m.vkvideo.ru/)
