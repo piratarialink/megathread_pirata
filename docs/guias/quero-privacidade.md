@@ -24,7 +24,7 @@
 - Encriptação de Email: GnuPG, GPG4WIN, Kleopatra no Windows ou OpenKeychain no Android
 - Armazenamento: HD ou SSD com VeraCrypt
 - Criptografia: Cryptomator e VeraCrypt (AES-128-GCM, XChaCha20-Poly1305)
-- Nuvem: NextCloud (chaves SSH, backup e armazenamento KeePassXC/Vaultwarden)
+- Nuvem: Nextcloud (chaves SSH, backup e armazenamento KeePassXC/Vaultwarden)
 - Navegador: Baseado no Firefox + nuMatrix + CSS Exfil Protection + Containers + arkenfox.js
 - Chat: Lemmy, SimpleX, Mastodon & XMPP
 - XMPP: Servidores que suportam OMEMO + Thunderbird, Conversations ou Gajim
