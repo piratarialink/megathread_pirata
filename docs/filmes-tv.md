@@ -35,6 +35,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Conta com a presença de anúncios, mas esses aparecem apenas nos players - use um adblock.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/pomfy.online/) / [2](https://www.urlvoid.com/scan/pomfy.stream/)
 
+### 🌟 [RIVO](https://rivo.st/)
+
+- Filmes e séries com vários servidores por título e troca automática quando um falha. Legendas em vários idiomas, incluindo português.
+- Assista junto com amigos (reprodução sincronizada com chat), continue de onde parou ou adicione à lista para assistir depois.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/rivo.st/)
+
 ### 🌟 [Stream Verde](https://streamverde.net/)
 
 - Site idealizado pelo grupo por trás da Steam Verde.
@@ -45,17 +51,6 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Assista as melhores séries gratuitamente sem a necessidade de cadastro. Praticamente zero buffering.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/seuseriados.com/)
-
-### 🌟 [HypeTV](https://hypetvbr.com/)
-
-- Filmes e séries online, vários disponíveis em 4K dublado, sem anúncios, interface rápida e disponivel para Smart TVs.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/hypetvbr.com/)
-
-### 🌟 [RIVO](https://rivo.st/)
-
-- Filmes e séries com vários servidores por título e troca automática quando um falha. Legendas em vários idiomas, incluindo português.
-- Assista junto com amigos (reprodução sincronizada com chat), continue de onde parou ou adicione à lista para assistir depois.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/rivo.st/)
 
 ### ▶️ [Clube do Dual](https://clubedodual.com/index.php?app=core&module=system&controller=login)
 
@@ -90,6 +85,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Plataforma de streaming de filmes e séries em alta definição (1080p), áudio dublado e legendado.
 - Interface moderna e responsiva, totalmente otimizada para computadores, dispositivos móveis e Smart TVs.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/brflix.lat/)
+
+### 🌟 [RIVO](https://rivo.st/)
+
+- Filmes e séries com vários servidores por título e troca automática quando um falha. Legendas em vários idiomas, incluindo português.
+- Assista junto com amigos (reprodução sincronizada com chat), continue de onde parou ou adicione à lista para assistir depois.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/rivo.st/)
 
 ### 🌟 [Aether](https://rentry.co/aetherdomains) / [2](https://legacy.aether.mom) / [3](https://aether.bar)
 
