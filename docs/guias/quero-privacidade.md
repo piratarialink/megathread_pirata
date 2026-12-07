@@ -9,7 +9,6 @@
 - uBlock Origin: Javascript sempre desativado em sites novos
 - Navegador baseado em Chromium: Cromite e Helium
 - Não cruzar nomes em logins: sempre use nomes diferentes em todas as redes sociais, de preferência palavras aleatórias
-- Colocar uma senha na BIOS do computador e trocar a senha do wi-fi/roteador (cole seu endereço IP na barra de URL do navegador ou busque pela opção 'Manage router' no seu aparelho móvel)
 - Criar **passphrases** com espaços e caracteres próprios da língua portuguesa: como `ç`, `~`, `'`
 - **Jamais** salve senhas pelo navegador, você pode ser vítima de infostealers. Utilize um gerenciador como Bitwarden ou KeePassXC
 - Sempre que possível fornecer um email temporário em sites que não sejam importantes: use de um provedor como o emailnator.com ou guerrilla mail
@@ -24,7 +23,7 @@
 - Encriptação de Email: GnuPG, GPG4WIN, Kleopatra no Windows ou OpenKeychain no Android
 - Armazenamento: HD ou SSD com VeraCrypt
 - Criptografia: Cryptomator e VeraCrypt (AES-128-GCM, XChaCha20-Poly1305)
-- Nuvem: NextCloud (chaves SSH, backup e armazenamento KeePassXC/Vaultwarden)
+- Nuvem: Nextcloud (chaves SSH, backup e armazenamento KeePassXC/Vaultwarden)
 - Navegador: Baseado no Firefox + nuMatrix + CSS Exfil Protection + Containers + arkenfox.js
 - Chat: Lemmy, SimpleX, Mastodon & XMPP
 - XMPP: Servidores que suportam OMEMO + Thunderbird, Conversations ou Gajim
@@ -41,7 +40,7 @@
 
 ## O avançado para privacidade
 
-- Onde obter monero: [Bisq](https://github.com/bisq-network/bisq), [RetoSwap](https://retoswap.com/#download), [Cake Wallet](https://github.com/cake-tech/cake_wallet/), [Infinity Exchanger](https://exchanger.infinity.taxi/), [Trocador](https://trocador.app/pt/) ou qualquer lugar que não precise de identidade (KYC).
+- Onde obter monero: [Bisq](https://github.com/bisq-network/bisq), [Stack](https://stackwallet.com/), [Cake Wallet](https://github.com/cake-tech/cake_wallet/), [Infinity Exchanger](https://exchanger.infinity.taxi/), [RetoSwap](https://retoswap.com/#download), [Trocador](https://trocador.app/pt/) ou qualquer lugar que não precise de identidade (KYC).
 - É possível comprar outra moeda e fazer exchange para Monero, esse tipo de troca deixa rastros insignificantes. 
 Melhor caminho: **BRL** ➜ **BTC ou LTC** ➜ **XMR** ➜ [**Cold Wallet**](https://www.getmonero.org/pt-br/downloads/index.html) (comprar litecoin de instituições como o mercado pago, transferir para uma wallet disposable e por fim enviar para uma carteira non-custodial sua).
 - Cobrar e receber por serviços: pessoalmente ou através de plataformas de escrow como o [FairTrade](https://kycnot.me/service/fairtrade) por exemplo.
