@@ -148,6 +148,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Desbrave mares digitais repletos de tesouros como novos filmes e webséries.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/heartive.pages.dev/)
 
+### ▶️ [KStream](https://kdesa.stream/)
+
+- Filmes e séries no navegador, sem cadastro. As opções de áudio e legendas variam conforme a fonte.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kdesa.stream/)
+
 ### ▶️ [PressPlayz](https://www.pressplay.top/)
 
 - Vasto compêndio de filmes e episódios na mais altíssima qualidade visual e sonora.
