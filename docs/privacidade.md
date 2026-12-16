@@ -206,7 +206,7 @@ Melhores distros embarcadas com LUKS: **Debian** para servidores (recebe suporte
 
 ## Criptografia de nuvem
 
-### [Nextcloud](https://nextcloud.com/)
+### [Nextcloud](https://nextcloud.com/install/)
 
 O Nextcloud é uma plataforma de colaboração e armazenamento em nuvem de código aberto, projetada para permitir que indivíduos e organizações gerenciem e compartilhem seus arquivos de forma segura e eficiente. Ele oferece uma ampla gama de recursos, incluindo armazenamento de arquivos, calendário, contatos, compartilhamento de documentos e colaboração em tempo real. O Nextcloud pode ser instalado em **servidores locais ou em provedores de nuvem de terceiros**, oferecendo assim maior controle sobre os dados e garantindo conformidade com requisitos de segurança e privacidade.
 
