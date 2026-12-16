@@ -76,6 +76,8 @@ O Cromite é para o Chrome/Brave o que o Librewolf é para o Firefox; fork do Ch
 
 Navegador que voltou a ser independente após ter passado um período problemático nas mãos da System1. Estável e personalizável, permite a instalação de extensões XUL por meio do Waterfox Classic, seguindo na direção contrária do Firefox Vanilla.
 
+- Bloqueador de anúncios embutido
+
 :::info Disponível para Windows, Android e IOS
 :::
 
