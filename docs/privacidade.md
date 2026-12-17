@@ -38,7 +38,6 @@ A inviolabilidade do lar só pode ser excepcionada em casos de flagrante delito,
 O LibreWolf é um navegador orientado para a privacidade baseado no Firefox que mantém o recurso upstreamed do RFP pelo projeto Tor Uplift ativo. Você mesmo pode fazer um fork do Librewolf e a partir daí gerar seu próprio navegador local + dependências (recomendado somente para usuários avançados).
 
 - Tecnologia anti-fingerprinting (Forte)
-- Não é afiliado com a Mozilla Foundation
 - Sem telemetria (coleta de dados sobre o uso do usuário)
 
 ![Librewolf](./images/librewolf.png)
@@ -47,7 +46,6 @@ O LibreWolf é um navegador orientado para a privacidade baseado no Firefox que 
 
 Procurando manter o legado do Mull Browser vivo, este software é o meio mais sigiloso de se navegar na internet pelo Android, totalmente código aberto, sem anúncios e com a telemetria já desativada desde a primeira interação.
 
-- Personalizado com ênfase na privacidade
 - Hardening avançado contra Fingerprint
 - uBlock Origin built-in
 
@@ -63,7 +61,6 @@ Todavia requer que o usuário configure de maneira manual, para uma privacidade 
 
 O Cromite é para o Chrome/Brave o que o Librewolf é para o Firefox; fork do Chromium baseado no fork do Bromite com bloqueio de anúncios e aprimoramentos de privacidade.
 
-- Anti-Fingerprinting
 - Adblock Plus built-in
 - Baseado no Chromium
 
@@ -75,6 +72,9 @@ O Cromite é para o Chrome/Brave o que o Librewolf é para o Firefox; fork do Ch
 ### [Waterfox](https://www.waterfox.com/)
 
 Navegador que voltou a ser independente após ter passado um período problemático nas mãos da System1. Estável e personalizável, permite a instalação de extensões XUL por meio do Waterfox Classic, seguindo na direção contrária do Firefox Vanilla.
+
+- Bloqueador de anúncios embutido
+- Permite desativar conexões WebRTC
 
 :::info Disponível para Windows, Android e IOS
 :::
@@ -206,7 +206,7 @@ Melhores distros embarcadas com LUKS: **Debian** para servidores (recebe suporte
 
 ## Criptografia de nuvem
 
-### [Nextcloud](https://nextcloud.com/)
+### [Nextcloud](https://nextcloud.com/install/)
 
 O Nextcloud é uma plataforma de colaboração e armazenamento em nuvem de código aberto, projetada para permitir que indivíduos e organizações gerenciem e compartilhem seus arquivos de forma segura e eficiente. Ele oferece uma ampla gama de recursos, incluindo armazenamento de arquivos, calendário, contatos, compartilhamento de documentos e colaboração em tempo real. O Nextcloud pode ser instalado em **servidores locais ou em provedores de nuvem de terceiros**, oferecendo assim maior controle sobre os dados e garantindo conformidade com requisitos de segurança e privacidade.
 
