@@ -52,6 +52,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Assista as melhores séries gratuitamente sem a necessidade de cadastro. Praticamente zero buffering.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/seuseriados.com/)
 
+### ▶️ [YouFilm](https://www.youfilm.online)
+
+- Streaming indexador. Assista Filmes, Séries, Animes e Doramas. Rápido, sem cadastro, interface moderna e responsiva.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/youfilm.online/)
+
 ### ▶️ [Clube do Dual](https://clubedodual.com/index.php?app=core&module=system&controller=login)
 
 - Fórum de compartilhamento de faixas de dublagem em português brasileiro.
@@ -112,6 +117,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Possui reprodução automática, seletor de tema e player próprio integrado, esportes ao vivo, lista de favoritos sincronizável, opção de desativar anúncios nas configurações e continuar assistindo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/bcine.ru/)
+
+### ▶️ [YouFilm](https://www.youfilm.online)
+
+- Streaming indexador. Assista Filmes, Séries, Animes e Doramas. Rápido, sem cadastro, interface moderna e responsiva.
+- Opções para assistir Legendado.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/youfilm.online/)
 
 ### ▶️ [HDToday](https://hdtoday.tv/)
 
