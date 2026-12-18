@@ -17,7 +17,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ## 📥 Download direto
 
-### 🌟 [Projeto Z-Library](https://z-library.sk/) • Necessário Cadastrar-se
+### 🌟 [Projeto Z-Library](https://pt.z-library.sk/) • Necessário Cadastrar-se
 
 :::tip **Dica:** A melhor forma de se usar o Z-Library é via [bot do Telegram](/outros/zlibrary.md)
 :::
