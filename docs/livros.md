@@ -153,15 +153,18 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 ### 📂 [12.000 Livros Kindle!](https://drive.google.com/drive/folders/1EoF3QomxBsoMTBGMEc_J5JW6r6cC-oCy?usp=drive_link)
 
 - Ampla gama de livros para kindle de maneira organizada.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/drive.google.com/)
 
 ## 🔦 Buscadores/Indexadores
 
 ### 🔍 [WeLib](https://br.welib.gl/)
+
 - Mirror do recém desativado Anna's Archive - acesse com cautela, criador se baseou na última versão do AA mas não liberou o código fonte.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/welib.gl/)
 
 ### 🔍 [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org) / [2](https://open-slum.pages.dev/)
-- Monitorador de links dos principais acervos para downloads de livros (zlibrary, annas-archive, libgen, scihub, etc). Listando quais estão online e quais estão off, vale a pena favoritar. 
+
+- Monitorador de links das principais shadow libraries (zlibrary, annas-archive, libgen, scihub, etc). Listando quais estão online e quais estão off, vale a pena favoritar. 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/open-slum.org/) / [2](https://www.urlvoid.com/scan/open-slum.pages.dev/)
 
 ### 🔍 [Boooky](https://iatizei.notion.site/Boooky-2efb6ffcf47a80e19a5fc6c4d2ac2f35)
