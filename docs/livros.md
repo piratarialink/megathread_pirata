@@ -164,7 +164,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ### 🔍 [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org) / [2](https://open-slum.pages.dev/)
 
-- Monitorador de links das principais shadow libraries (zlibrary, annas-archive, libgen, scihub, etc). Listando quais estão online e quais estão off, vale a pena favoritar. 
+- Monitorador de links das principais shadow libraries (zlibrary, welib, libgen, scihub, etc). Listando quais estão online e quais estão off, vale a pena favoritar. 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/open-slum.org/) / [2](https://www.urlvoid.com/scan/open-slum.pages.dev/)
 
 ### 🔍 [Boooky](https://iatizei.notion.site/Boooky-2efb6ffcf47a80e19a5fc6c4d2ac2f35)
