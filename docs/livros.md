@@ -156,15 +156,13 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ## 🔦 Buscadores/Indexadores
 
-### 🌟 [Anna's Archive](https://br.annas-archive.pk/)
+### 🔍 [WeLib](https://br.welib.gl/)
+- Mirror do recém desativado Anna's Archive - acesse com cautela, criador se baseou na última versão do AA mas não liberou o código fonte.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/welib.gl/)
 
-- O "acervo da anna" é um poderoso mecanismo de pesquisa cujas fontes são as _shadow libraries_ mais conhecidas e usadas amplamente: libgen. z-library, sci-hub, entre outras.
-- [Checar URLs atualizadas pela Wikipédia](https://en.wikipedia.org/wiki/Anna%27s_Archive)
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/br.annas-archive.li/)
-
-### 🔍 [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org)
+### 🔍 [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org) [2](https://open-slum.pages.dev/)
 - Monitorador de links dos principais acervos para downloads de livros (zlibrary, annas-archive, libgen, scihub, etc). Listando quais estão online e quais estão off, vale a pena favoritar. 
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/open-slum.org/)
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/open-slum.org/) / [2](https://www.urlvoid.com/scan/open-slum.pages.dev/)
 
 ### 🔍 [Boooky](https://iatizei.notion.site/Boooky-2efb6ffcf47a80e19a5fc6c4d2ac2f35)
 
@@ -173,7 +171,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ### 🔍 [Buscador de Livros Rave](https://ravebooksearch.com/)
 
-- Os usuários são ajudados por este motor de busca a encontrar downloads gratuitos de e-books, bem como audiobooks.
+- Motor de busca para encontrar e-books gratuitos, bem como audiobooks.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/ravebooksearch.com/)
 
 ## 💼 Aplicativos
