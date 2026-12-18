@@ -12,7 +12,7 @@
 - Criar **passphrases** com espaços e caracteres próprios da língua portuguesa: como `ç`, `~`, `'`
 - **Jamais** salve senhas pelo navegador, você pode ser vítima de infostealers. Utilize um gerenciador como Bitwarden ou KeePassXC
 - Sempre que possível fornecer um email temporário em sites que não sejam importantes: use de um provedor como o emailnator.com ou guerrilla mail
-- Fotos, vídeos e outros arquivos: remover metadados (informações adicionais que revelam sua localização) com o exiftool ou image toolbox
+- Fotos, vídeos e outros arquivos: remover metadados (informações adicionais que revelam sua localização) com o exiftool
 - Verifique a procedência de URLs suspeitas: Confira o tempo de registro e demais informações em sites como [registro.br](https://registro.br/tecnologia/ferramentas/) ou [invertexto.com](https://www.invertexto.com/whois).
 
 ## O intermediário para privacidade
