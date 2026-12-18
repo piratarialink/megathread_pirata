@@ -383,7 +383,6 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 - [Stylus](https://github.com/openstyles/stylus) - Instale temas CSS modificados. Uma das melhores ferramentas para customizar e escurecer sites.
 - [Firefox Multi-Account Containers](https://github.com/mozilla/multi-account-containers/) - Separa a sua navegação na web em diferentes _containers_. O que pode parecer inútil à primeira vista, no entanto, isso confunde CDNs que tentam vigiar o seu histórico e cookies sem o seu consentimento. 
 - [Bitwarden](https://bitwarden.com/download/) - Une todas as suas senhas em um cofre à prova de _infostealers_, outras funções podem ser desbloqueadas pagando, mas o plano gratuito já é suficiente.
-- [I still don't care about cookies](https://github.com/OhMyGuus/I-Still-Dont-Care-About-Cookies) - Livre-se de requests de cookies em qualquer site. Fork da extensão "I Don't Care about Cookies".
 - [NoScript](https://noscript.net/) - Bloqueia todos os scripts do site e também previne ataques XSS. Comumente conhecido por vir pré-instalado no navegador Tor.
 - [Port Authority](https://github.com/ACK-J/Port_Authority/) - Defesa em tempo real contra ofensivas hackers do tipo _port mapping_. Ideal para quando o tracker privado ou warez que você participa pedir para realizar _port forwarding_.
 - [CanvasBlocker](https://github.com/kkapsner/CanvasBlocker) - Extensão já recomendada pelo FMHY que impede que domínios usem APIs baseadas em JavaScript para coletar a impressão digital de seu _browser_.
@@ -397,7 +396,6 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 - [tg-archive](https://github.com/knadh/tg-archive) - Arquiva grupos como páginas de HTML estático na web.
 - [Scanbitbot](https://t.me/scanbitbot) - Mostra o ID de qualquer canal/grupo, seja ele privado ou não.
 - **[Pago]** [SMSPVA](https://smspva.com) / [NotzSMS](https://t.me/NotzSMSBot) - Número virtual internacional para contornar restrições regionalmente. Tenha preferência por números da Romênia e países balcânicos.
-- [RestrictedContentDL](https://github.com/bisnuray/RestrictedContentDL) - Ferramenta para hospedar um container no Docker e fazer o download de conteúdo protegido - coloque os IDs na configuração e rode os localmente - Post original por [u/c5e3](https://old.reddit.com/r/androidapps/comments/1ktt3fw/bypass_telegram_channel_copyforward_restrictions/).
 - [Tg mirror](https://github.com/viniped/tg_mirror) - Clona canais/grupos de maneira automatizada. Inicie o script com o foward_module.py.
 - [Save restricted content bot](https://t.me/Ai1t_src1Bot) - Use apenas em última hipótese caso não consiga salvar conteúdo protegido com o tg mirror/tdl.
 
@@ -460,7 +458,6 @@ Se for pagar por uma VPS, escolha DreamHost ou [qualquer uma dessas opções.](h
 - [TTM](https://t.me/TTMlogsBot) - Bot que coleta credenciais de usuários de diversos sites.
 - [STEAM7](https://t.me/steamiq) / [SharedSteam](https://t.me/+5QYQn11dAxMzNDU6) - Contas Steam.
 - [22.Do](https://22.do/pt/) - Domínio outlook, hotmail e gmail descartável - perfeito para necessidades de curto prazo, como cadastros online e acesso a links de download.
-- [getedumail](https://getedumail.com/) / [edumail](https://edumailfree.com/) - Mesmo conceito do 22.Do mas para endereços de email de instituições educacionais.
 - **[Pago]** [Xinyu Store](https://xinyustore.com/) - Fornece assinaturas **compartilhadas** da Alura, Qconcursos e estratégia para você estudar a preços justos e acessíveis.
 - [CrackingX](https://crackingx.com) - Combolists e contas de streaming.
 - **[Pago]** [Kotas](https://www.kotas.com.br/servico/kotas) - Divida logins da Udemy, Babbel, Proton VPN, CapCut e Canva Pro com outros usuários da web.
