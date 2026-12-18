@@ -160,7 +160,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 - Mirror do recém desativado Anna's Archive - acesse com cautela, criador se baseou na última versão do AA mas não liberou o código fonte.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/welib.gl/)
 
-### 🔍 [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org) [2](https://open-slum.pages.dev/)
+### 🔍 [Shadow Library Uptime Monitor (SLUM)](https://open-slum.org) / [2](https://open-slum.pages.dev/)
 - Monitorador de links dos principais acervos para downloads de livros (zlibrary, annas-archive, libgen, scihub, etc). Listando quais estão online e quais estão off, vale a pena favoritar. 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/open-slum.org/) / [2](https://www.urlvoid.com/scan/open-slum.pages.dev/)
 
