@@ -12,7 +12,7 @@
 - Criar **passphrases** com espaços e caracteres próprios da língua portuguesa: como `ç`, `~`, `'`
 - **Jamais** salve senhas pelo navegador, você pode ser vítima de infostealers. Utilize um gerenciador como Bitwarden ou KeePassXC
 - Sempre que possível fornecer um email temporário em sites que não sejam importantes: use de um provedor como o emailnator.com ou guerrilla mail
-- Fotos, vídeos e outros arquivos: remover metadados (informações adicionais que revelam sua localização) com o exiftool ou image toolbox
+- Fotos, vídeos e outros arquivos: remover metadados (informações adicionais que revelam sua localização) com o exiftool
 - Verifique a procedência de URLs suspeitas: Confira o tempo de registro e demais informações em sites como [registro.br](https://registro.br/tecnologia/ferramentas/) ou [invertexto.com](https://www.invertexto.com/whois).
 
 ## O intermediário para privacidade
@@ -22,14 +22,14 @@
 - Email: Autohospedado com mailcow/mail-in-a-box ou cock.li + Claws Mail
 - Encriptação de Email: GnuPG, GPG4WIN, Kleopatra no Windows ou OpenKeychain no Android
 - Armazenamento: HD ou SSD com VeraCrypt
-- Criptografia: Cryptomator e VeraCrypt (AES-128-GCM, XChaCha20-Poly1305)
+- Criptografia: Cryptomator e VeraCrypt (AES-256-GCM, XChaCha20-Poly1305 para RAM)
 - Nuvem: Nextcloud (chaves SSH, backup e armazenamento KeePassXC/Vaultwarden)
 - Navegador: Baseado no Firefox + nuMatrix + CSS Exfil Protection + Containers + arkenfox.js
 - Chat: Lemmy, SimpleX, Mastodon & XMPP
 - XMPP: Servidores que suportam OMEMO + Thunderbird, Conversations ou Gajim
 - Android: GrapheneOS e LineageOS
 - Desktop: Linux com LUKS (Live Boot com Whonix/Tails OS para um sigilo maior)
-- Anti-Scraping: Anubis
+- Anti-Scraping: GroundShade
 - Provedor de dominio: Njalla, Cloudflare & Porkbun
 - Git: Forgejo
 - Meet: Jit.si & Mattermost
@@ -40,7 +40,7 @@
 
 ## O avançado para privacidade
 
-- Onde obter monero: [Bisq](https://github.com/bisq-network/bisq), [Stack](https://stackwallet.com/), [Cake Wallet](https://github.com/cake-tech/cake_wallet/), [Infinity Exchanger](https://exchanger.infinity.taxi/), [RetoSwap](https://retoswap.com/#download), [Trocador](https://trocador.app/pt/) ou qualquer lugar que não precise de identidade (KYC).
+- Onde obter monero: [Telegram](https://t.me/unstoppable_swap_bot), [Bisq](https://github.com/bisq-network/bisq), [Stack](https://stackwallet.com/), [Cake Wallet](https://github.com/cake-tech/cake_wallet/), [RetoSwap](https://retoswap.com/#download), [Trocador](https://trocador.app/pt/) ou qualquer lugar que não precise de identidade (KYC).
 - É possível comprar outra moeda e fazer exchange para Monero, esse tipo de troca deixa rastros insignificantes. 
 Melhor caminho: **BRL** ➜ **BTC ou LTC** ➜ **XMR** ➜ [**Cold Wallet**](https://www.getmonero.org/pt-br/downloads/index.html) (comprar litecoin de instituições como o mercado pago, transferir para uma wallet disposable e por fim enviar para uma carteira non-custodial sua).
 - Cobrar e receber por serviços: pessoalmente ou através de plataformas de escrow como o [FairTrade](https://kycnot.me/service/fairtrade) por exemplo.
