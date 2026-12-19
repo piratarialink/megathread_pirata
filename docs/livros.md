@@ -172,11 +172,6 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 - Diretório nacional para as principais e melhores bibliotecas virtuais do momento.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/iatizei.notion.site/)
 
-### 🔍 [Buscador de Livros Rave](https://ravebooksearch.com/)
-
-- Motor de busca para encontrar e-books gratuitos, bem como audiobooks.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/ravebooksearch.com/)
-
 ## 💼 Aplicativos
 
 ### 🔗 [Libation](https://github.com/rmcrackan/Libation)
