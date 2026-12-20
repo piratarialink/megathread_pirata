@@ -292,10 +292,20 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 - Já funciona direto no Android Auto sem problemas.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/morphe.software/)
 
-### 🌟 [**MySpoti**](https://github.com/kota-zo/myspoti)
+### 🌟 [**Melo**](https://melo.aarushsagar.com/)
+
+- Um cliente nativo do YouTube Music para Android, com Spotify para sua biblioteca, playlists e recomendações.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/melo.aarushsagar.com/)
+
+### 🌟 [**Revera (antigo MySpoti)**](https://revera.caruno.wtf/carunodev/Revera)
 
 - Client de código aberto para o Spotify no Android - bloqueia anúncios e libera funções premium.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/revera.caruno.wtf/)
+
+### 🌟 [**ArchiveTune**](https://archivetune.miuka.moe/)
+
+- Client de código aberto para o Spotify no Android - bloqueia anúncios e libera funções premium.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/archivetune.miuka.moe/)
   
 ### 🌟 [**SpotiFLAC-Mobile**](https://github.com/zarzet/SpotiFLAC-Mobile)
 
