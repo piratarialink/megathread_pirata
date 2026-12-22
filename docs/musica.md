@@ -151,8 +151,7 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 
 ## 🎵 Aplicativos para Desktop
 
-### 🌟 [**SpotiFLAC**](https://github.com/afkarxyz/SpotiFLAC)
-
+### 🌟 [**Flacora**](https://github.com/spotbye/Flacora)
 - Consiga músicas do Spotify em FLAC puro via Amazon Music, Qobuz e Tidal com a ajudinha dessa aplicação.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
@@ -288,33 +287,33 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 
 ### 🌟 [**YT Music Morphe**](https://morphe.software/)
 
-- Alternativa para o Revanced
+- Alternativa para quem não prefere usar o Revanced.
 - Já funciona direto no Android Auto sem problemas.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/morphe.software/)
+
+### 🌟 [**Mornye**](https://github.com/mornyeapp/Mornye)
+
+- Antigo SpotiFLAC-Mobile, escrito em Dart para iOS, Desktop e Android.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
 ### 🌟 [**Melo**](https://melo.aarushsagar.com/)
 
 - Um cliente nativo do YouTube Music para Android, com Spotify para sua biblioteca, playlists e recomendações.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/melo.aarushsagar.com/)
 
-### 🌟 [**Revera (antigo MySpoti)**](https://revera.caruno.wtf/carunodev/Revera)
+### 🌟 [**Orpheon**](https://github.com/kota-zo/Orpheon)
 
-- Client de código aberto para o Spotify no Android - bloqueia anúncios e libera funções premium.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/revera.caruno.wtf/)
+- Client de código aberto para o Spotify e Deezer no Android e na Android TV - antes conhecido como MySpoti.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
 ### 🌟 [**ArchiveTune**](https://archivetune.miuka.moe/)
 
 - Client de código aberto para o Spotify no Android - bloqueia anúncios e libera funções premium.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/archivetune.miuka.moe/)
-  
-### 🌟 [**SpotiFLAC-Mobile**](https://github.com/zarzet/SpotiFLAC-Mobile)
-
-- Port do SpotiFLAC escrito em Flutter para iOS e Android, minimalista e pouco exigente em relação as especificações de aparelho.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
 ### 🌟 [**Gyawun**](https://jhelumcorp.github.io/)
 
-- Streaming de música de alta qualidade diretamente do seu telefone com facilidade.
+- Streaming de música de alta qualidade diretamente no seu telefone com facilidade.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/jhelumcorp.github.io/)
 
 ### 🌟 [**Spotube**](https://spotube.krtirtho.dev/)
