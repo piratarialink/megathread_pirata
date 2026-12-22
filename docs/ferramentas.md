@@ -78,12 +78,13 @@ Ferramentas para ativação, userscripts, gerenciadores de download, assistentes
 - [PKGs do Appstorrent](https://appstorrent.ru/os/) - Site russo com arquivos de firmware de diferentes versões do Macintosh para fazer upgrade/downgrade e criar pendrive bootável dentro do Hackintosh.
 - [Pacotes do Office para Mac](https://massgrave.dev/office_for_mac) - Página bem organizada para downloads de imagens do Office para Mac.
 - [Adobe-Downloader](https://github.com/X1a0He/Adobe-Downloader/blob/main/readme-en.md) - Script do Macked para baixar aplicativos da Creative Cloud - quando o download terminar, arraste os apps para o [Activation Tool](https://macked.app/adobe-activation-tool-crack.html) para ativá-los.
+- [Vorssaint](https://vorssaint.com/) - Alguns recursos extras como o floating mode, colar e recortar para o Finder e outros que não são incluídos por padrão.
 - [BetterDisplay](https://github.com/waydabber/BetterDisplay) - Praticamente obrigatório caso você não esteja usando um monitor da Apple.
 - **[Freemium]** [Infuse](https://firecore.com/infuse) - Media center para gerenciar streams juntamente com o [TorBox + macFUSE](https://github.com/TorBox-App/torbox-media-center).
 - [Stats](https://github.com/exelban/stats) - O equivalente do HWiNFO para o OS X.
 - [UTM](https://github.com/utmapp/UTM/releases) - VM multissistema baseada no QEMU.
 - [MacPass](https://github.com/MacPass/MacPass) - Port do KeePass original para o Macintosh.
-- [TinkerTool](http://www.bresink.com/osx/TinkerTool.html) - Utilitário para customizar o ambiente desktop e outros recursos. 
+- [TinkerTool](http://www.bresink.com/osx/TinkerTool.html) - Utilitário para customizar o ambiente desktop e desativar/reativar animações.
 - **[Trialware]** [CrossOver](https://www.codeweavers.com/crossover) - Faz o papel de rodar jogos do Windows no MacOS.
 - **[Freemium]** [AIDente](https://apphousekitchen.com/) - Aumenta a vida útil da bateria do MacBook.
 - **[Pago]** [Little Snitch](https://obdev.at/products/littlesnitch/index.html) - Limita o uso da Internet e envio de dados para servidores específicos.

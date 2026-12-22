@@ -47,6 +47,10 @@ Esses são alguns sites para encontrar tradução PT-BR para seus jogos:
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/ggames.com.br/)
 
+### 🔗 [Joao13](https://joao13traducoes.com/)
+
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/joao13traducoes.com/)
+
 ## ⚙ Programas
 
 ### 🌟 [Hydra](https://github.com/hydralauncher/hydra)
