@@ -21,8 +21,6 @@ Ao acessá-los você garante que atingiu a maioridade civil.**
 
 [Eroge Download](https://erogedownload.com) - VNs eróticas + links "importantes" no fim da página.
 
-[Hottok](https://t.me/hottoknowbot) - Bot do Telegram que desnuda fotos.
-
 [Better Repack](https://dl.betterrepack.com)
 
 [Empornium](https://empornium.is) - Tracker de conteúdo explícito.
