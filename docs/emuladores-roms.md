@@ -262,11 +262,6 @@ Os emuladores simulam as ações dos consoles de jogos, enquanto as ROMs são c�
 - Acervo aberto e sem fins lucrativos com centenas de rom-sets, jogos de 360 em GoD para RGH e dumps de CD-ROMs em formato de ISO.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/archive.org/)
 
-### 🌟 [**Vimm's Lair**](https://vimm.net/)
-
-- O melhor e mais seguro site para encontrar roms, dedicado à preservação de centenas de sistemas e jogos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/vimm.net/)
-
 ### 🌟 [**Axekin**](https://www.axekin.com/)
 
 - Projeto de autoria da equipe de desenvolvimento do AnkerGames. Encontre o que deseja e saia com um link de download - sem adware, sem custo, sem surpresas ruins.
