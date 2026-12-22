@@ -293,7 +293,7 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 
 ### 🌟 [**Mornye**](https://github.com/mornyeapp/Mornye)
 
-- Antigo SpotiFLAC-Mobile, escrito em Dart para iOS, Desktop e Android.
+- Antigo SpotiFLAC-Mobile, escrito em Dart para iOS, Desktop e Android. [Catálogo de extensões.](https://github.com/mornyeapp/Mornye-Extension/tree/main/extensions)
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
 ### 🌟 [**Melo**](https://melo.aarushsagar.com/)
