@@ -316,10 +316,10 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 - Streaming de música de alta qualidade diretamente no seu telefone com facilidade.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/jhelumcorp.github.io/)
 
-### 🌟 [**Spotube**](https://spotube.krtirtho.dev/)
+### 🌟 [**Spotube**](https://spotube.org/pt-BR)
 
 - Cliente de código aberto para o Spotify que não requer premium [nem Electron!](https://web.archive.org/web/20251128101108/https://www.xda-developers.com/sick-every-pc-program-electron-app/) Disponível para desktop e celular!
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/spotube.krtirtho.dev/)
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/spotube.org/)
 
 ### 🌟 [**Metrolist**](https://metrolist.cc/)
 
