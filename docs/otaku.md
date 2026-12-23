@@ -244,6 +244,11 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 - Drive do Google contendo traduções de mangás. Com ainda mais conteúdo a ser adicionado no futuro.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/drive.google.com)
 
+  #### 🌸 [VegiToons](https://vegitoons.black/)
+
+- Acervo completo de manhwa atualizado todo dia
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/drive.google.com)
+
 #### 🌸 [KindleOtaku](https://kindleotaku.blogspot.com/)
 
 - Postagem de mangás no formato aceito pelo Kindle. Requer uma conta no Terabox para efetuar o download, algo que você pode criar com um email descartável no tempgmail.net ou semelhantes.
