@@ -83,6 +83,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/encontre.tv/)
 
+### ▶️ [Eden](https://noeden.lol/)
+
+- Plataforma brasileira de streaming com filmes, séries e animes em alta definição (1080p gratuito e 4K opcional), com várias opções dubladas em PT-BR.
+- Interface cinematográfica responsiva para desktop e celular, múltiplos servidores por título com troca automática em caso de falha, suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+
 ## 🆎 Legendados
 
 ### 🌟 [BRFLIX](https://brflix.lat/)
@@ -178,6 +184,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Uma variedade de séries de TV, filmes, animes e documentários aclamados sem nenhum custo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/yassflix.net/)
+
+### ▶️ [Eden](https://noeden.lol/)
+
+- Streaming de filmes e séries no áudio original em alta definição (1080p gratuito e 4K opcional), com legendas em português e troca automática de servidores no player.
+- Navegação limpa fora do player, interface moderna para PC e celular, Chromecast/AirPlay, pular abertura/créditos e histórico de reprodução sincronizado.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
 
 ## 📺️ TV
 
