@@ -91,6 +91,12 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesonlinecc.org/)
  ‎
+#### ▶️ [Eden](https://noeden.lol/)
+
+- Catálogo completo de animes com opções dubladas em PT-BR e legendadas, player rápido com múltiplos servidores, detecção de abertura (pular intro) e transmissão via Chromecast/AirPlay.
+- Navegação limpa sem popups invasivos fora do player, interface responsiva para desktop e mobile, sistema de perfis e lista de favoritos.
+- [Verificação de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+
 ### 📥 ➜ Download Direto
 
 ---
