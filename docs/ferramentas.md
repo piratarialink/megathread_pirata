@@ -148,6 +148,7 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 - [predb.org](http://predb.org/) - Rastreador da cena.
 - [predb.me](https://predb.me/) - Rastreador da cena.
 - [predb.net](https://predb.net/) - Rastreador da cena.
+- [ngp.re](https://ngp.re/) - Rastreador da cena e P2P.
 - [srrdb.com](http://srrdb.com/) - Rastreador da cena.
   Operadores de pesquisa muito úteis para filtrar resultados. Como pesquisar:
   `r:palavra_chave_da_busca`;
