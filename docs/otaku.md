@@ -62,10 +62,10 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 - Site brasileiro de streaming de animes com catálogo em boa qualidade, lançamentos atualizados automaticamente, listas personalizadas e comunidade integrada.
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesice.app/)
 
-#### ▶️ [AnimesFHD](https://animesfhd.net/)
+#### ▶️ [AnimesFHD](https://animesfhd.org/)
 
 - Site de streaming de animes em português, com catálogo organizado por títulos, temporadas e episódios.
-- [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesfhd.net/)
+- [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesfhd.org/)
 
 #### ▶️ [AniTube](https://www.anitube.news)
 
