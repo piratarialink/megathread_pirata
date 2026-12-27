@@ -31,6 +31,11 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 - É essencial utilizar um bloqueador de anúncios robusto ao navegar; pois o site exibe anúncios extremamente agressivos que contêm scripts maliciosos em JS. Mais info acerca do tema [aqui](https://redlib.catsarch.com/r/pirataria/s/3Bopziwr1R).
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/redecanais.by/)
 
+#### ▶️ [AnimesFHD](https://animesfhd.org/)
+
+- Mais de 11 mil títulos em português, entre animes e filmes, legendados e dublados, organizados por temporadas e episódios.
+- [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesfhd.org/)
+
 #### ▶️ [Tomato](https://tomatoanimes.com/watch?id=1089)
 
 - Está com bloqueio de DMCA na página principal e no desktop, funciona normalmente pelo aplicativo.
@@ -61,11 +66,6 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 
 - Site brasileiro de streaming de animes com catálogo em boa qualidade, lançamentos atualizados automaticamente, listas personalizadas e comunidade integrada.
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesice.app/)
-
-#### ▶️ [AnimesFHD](https://animesfhd.net/)
-
-- Site de streaming de animes em português, com catálogo organizado por títulos, temporadas e episódios.
-- [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesfhd.net/)
 
 #### ▶️ [AniTube](https://www.anitube.news)
 
