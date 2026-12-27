@@ -189,7 +189,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 - Leitor e conversor de ebooks. Funciona com formatos diversos e tem integração com leitor de ebook (Kindle, Kobo, etc.)
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
-### 🔗 [DeDRM tools](https://github.com/apprenticeharper/DeDRM_tools) (Multiplataforma)
+### 🔗 [DeDRM tools](https://github.com/Satsuoni/DeDRM_tools) (Multiplataforma)
 
 - Plugin para o Calibre para remover DRM de livros comprados na Amazon ou Google Books.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
@@ -203,7 +203,6 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ### 🌟 [AudioBook Bay](https://audiobookbay.lu/) / [2](https://audiobookbay.se/) • Necessário Cadastrar-se
 
-- Excelente coleção de audiolivros e compartilha muito conteúdo com o MyAnonamouse.
 - Para baixar sem uma conta, copie o hash de informações e cole-o no seu cliente de torrent. Exemplo: `magnet:?xt=urn:btih:INFOHASH`
 - Muda constantemente de domínio, para se manter atualizado confira o [subreddit oficial](https://www.reddit.com/r/AudioBookBay/)
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/audiobookbay.lu/) / [2](https://www.urlvoid.com/scan/audiobookbay.se/)
