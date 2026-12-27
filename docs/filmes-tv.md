@@ -52,6 +52,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Assista as melhores séries gratuitamente sem a necessidade de cadastro. Praticamente zero buffering.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/seuseriados.com/)
 
+### 🌟 [Eden](https://noeden.lol/)
+
+- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
+- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
 - Streaming indexador, assista filmes, séries, animes e doramas. Tudo rápido, sem cadastro, com uma interface moderna e responsiva.
@@ -82,12 +88,6 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 ### ▶️ [Encontrei.me](https://encontre.me/)
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/encontre.tv/)
-
-### ▶️ [Eden](https://noeden.lol/)
-
-- Plataforma brasileira de streaming com filmes, séries e animes em alta definição (1080p gratuito e 4K opcional), com várias opções dubladas em PT-BR.
-- Interface cinematográfica responsiva para desktop e celular, múltiplos servidores por título com troca automática em caso de falha, suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
 
 ## 🆎 Legendados
 
@@ -123,6 +123,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Possui reprodução automática, seletor de tema e player próprio integrado, esportes ao vivo, lista de favoritos sincronizável, opção de desativar anúncios nas configurações e continuar assistindo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/bcine.ru/)
+
+### 🌟 [Eden](https://noeden.lol/)
+
+- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
+- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
 
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
@@ -184,12 +190,6 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Uma variedade de séries de TV, filmes, animes e documentários aclamados sem nenhum custo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/yassflix.net/)
-
-### ▶️ [Eden](https://noeden.lol/)
-
-- Streaming de filmes e séries no áudio original em alta definição (1080p gratuito e 4K opcional), com legendas em português e troca automática de servidores no player.
-- Navegação limpa fora do player, interface moderna para PC e celular, Chromecast/AirPlay, pular abertura/créditos e histórico de reprodução sincronizado.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
 
 ## 📺️ TV
 
