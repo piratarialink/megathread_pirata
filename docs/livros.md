@@ -144,7 +144,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 - [Resultados de Segurança da URL](https://www.urlvoid.com/scan/tudohqemanga.com.br/)
 
-### 🔗 [SoQuadrinhos](https://site.soquadrinhos.com/)
+### 🔗 [Só Quadrinhos](https://site.soquadrinhos.com/)
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/site.soquadrinhos.com/)
 
