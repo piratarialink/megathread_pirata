@@ -57,6 +57,12 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 - Player responsivo com múltiplos servidores HLS, suporte a gestos e integração com [Discord](https://discord.gg/TZkEWCVZr6).
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
+### ▶️ [Eden](https://noeden.lol/animes)
+
+- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
+- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+
 #### ▶️ [AnimesIce](https://animesice.app)
 
 - Site brasileiro de streaming de animes com catálogo em boa qualidade, lançamentos atualizados automaticamente, listas personalizadas e comunidade integrada.
@@ -89,8 +95,8 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 
 #### ▶️ [Animesonlinecc](https://animesonlinecc.to)
 
-- [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesonlinecc.org/)
- ‎
+- [Verificação de segurança da URL](https://www.urlvoid.com/scan/animesonlinecc.org/) 
+
 ### 📥 ➜ Download Direto
 
 ---

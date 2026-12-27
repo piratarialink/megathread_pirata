@@ -47,7 +47,7 @@ Esses são alguns sites para encontrar tradução PT-BR para seus jogos:
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/ggames.com.br/)
 
-### 🔗 [Joao13](https://joao13traducoes.com/)
+### 🔗 [João13](https://joao13traducoes.com/)
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/joao13traducoes.com/)
 
@@ -279,8 +279,7 @@ Esses são alguns sites para encontrar tradução PT-BR para seus jogos:
 
 ### 🔗 [Iguinho](https://iguinho.com.br/jogos-m.html)
 
-- Famoso site nacional dos anos 2000/2010 que ainda proporciona lazer e educação por meio de uma quantidade considerável de jogos.
-  Episódios da série animada Gui & Estopa também podem ser vistos gratuitamente.
+- Site nacional dos anos 2000/2010 com jogos e episódios da série Gui & Estopa que podem ser vistos gratuitamente.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/iguinho.com.br/)
 
 ## 🔦 Buscadores
