@@ -102,21 +102,11 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ## 💥 Gibis
 
-### 🌟 [GetComics](https://getcomics.org/)
-
-- Website gringo com ótimo acervo de HQs para download em CBZ e CBR.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/getcomics.org/)
-
-### 🌟 [WinxClubMagazinesBr](https://winxclubmagazinesbr.blogspot.com/)
+### 🌟 [WC Mag e Variedades](https://winxclubmagazinesbr.blogspot.com/)
 
 - WinxClub é um blog do blogspot com um acervo **gigantesco** de gibis de Turma da Mônica e Turma da Mônica Jovem.
 - Leitura online e download em PDF disponivel no Mega e Mediafire.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/winxclubmagazinesbr.blogspot.com/)
-
-### 🌟 [BatCave](https://batcave.biz/)
-
-- Acervo gringo enorme de quadrinhos para leitura online.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/batcave.biz/)
 
 ### 🔗 [Darkseid Club](https://site.ds-club.net/)  • Necessário Cadastrar-se
 
@@ -129,6 +119,16 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 - KuroScan é uma Scan especializada nas HQs de Julia Kendall.
 - Downloads disponíveis no MediaFire e Mega. Não baixar do 4shared.
 - [Resultados de Segurança da URL](https://www.urlvoid.com/scan/kuroscan.blogspot.com/)
+
+### 🔗 [BatCave](https://batcave.biz/)
+
+- Acervo gringo com uma enorme quantidade de quadrinhos para leitura online.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/batcave.biz/)
+
+### 🔗 [GetComics](https://getcomics.org/)
+
+- Website gringo com ótimo acervo de HQs para download em CBZ e CBR.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/getcomics.org/)
 
 ### 🔗 [NdranghetaHQs](https://ndrangheta-br.blogspot.com/)
 
