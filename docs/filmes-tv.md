@@ -52,11 +52,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Assista as melhores séries gratuitamente sem a necessidade de cadastro. Praticamente zero buffering.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/seuseriados.com/)
 
-### 🌟 [Eden](https://noeden.lol/)
+### 🌟 [Kairou](https://kairou.space/)
 
-- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
-- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+- Plataforma brasileira com meses no ar e comunidade ativa (+1.700 membros no [Telegram](https://t.me/kairoufilmes/6314)) para assistir filmes, séries e animes em alta definição (1080p gratuito e 4K opcional), dublado e legendado.
+- Multi-servidores com failover automático, player próprio leve, pular abertura/créditos, perfis sincronizáveis, Chromecast/AirPlay, apps nativos (Android/TV) e interface limpa sem popups no catálogo.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
@@ -74,11 +74,6 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Clássicos preservados do Cinema e da TV para baixar pelo MEGA ou Terabox.
 - Ajude o site a se manter ativo doando ou sendo membro VIP.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/memoriadatv.com/) / [2](https://www.urlvoid.com/scan/clubehd.com/)
-
-### ▶️ [Kairou](https://kairou.space/)
-
-- Player veloz com múltiplos servidores HLS, suporte a Google Cast, AirPlay, gestos touch em mobile e interface moderna e limpa sem anúncios invasivos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
 ### ▶️ [NetCine](https://netcinex.si/)
 
@@ -124,11 +119,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Possui reprodução automática, seletor de tema e player próprio integrado, esportes ao vivo, lista de favoritos sincronizável, opção de desativar anúncios nas configurações e continuar assistindo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/bcine.ru/)
 
-### 🌟 [Eden](https://noeden.lol/)
+### 🌟 [Kairou](https://kairou.space/)
 
-- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
-- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+- Streaming em alta definição (1080p gratuito e 4K opcional) com áudio original e legendas em português sincronizáveis, múltiplos servidores com troca automática no player e suporte a upload de legendas (`.srt`/`.vtt`).
+- Interface moderna e responsiva para PC, celular e Smart TVs, perfis, pular abertura/créditos, Chromecast/AirPlay e comunidade ativa no [Telegram](https://t.me/kairoufilmes/6314).
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
@@ -294,7 +289,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 ‎ ‎ 
 _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**](outros/filmesmobile.md)_
-‎ 
+
 
 ## 🧲 Torrent/P2P
 
