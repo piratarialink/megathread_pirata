@@ -287,9 +287,9 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Cliente do Jellyfin para gerenciar arquivos com rapidez e facilidade.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
-‎ ‎
+‎ ‎ 
 _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**](outros/filmesmobile.md)_
- 
+  
 
 ## 🧲 Torrent/P2P
 
