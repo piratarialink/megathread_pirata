@@ -51,17 +51,11 @@ Lista que engloba tudo referente à cultura japonesa, embora possa ter também s
 - Descubra novos clássicos e animações em **HD/Full HD/Hi-Res** para assistir enquanto estiver online. [Falha na conexão? Tente isso.](guias/dns.md)
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/hinatasoul.com/)
 
-#### ▶️ [Kairou](https://kairou.space/)
+#### 🌟 [Kairou](https://kairou.space/)
 
-- Acervo de animes com alta definição de vídeo, opções legendadas e dubladas em português do Brasil.
-- Player responsivo com múltiplos servidores HLS, suporte a gestos e integração com [Discord](https://discord.gg/TZkEWCVZr6).
+- Acervo completo de animes em alta definição (1080p gratuito e 4K opcional), com opções **dubladas e legendadas** em PT-BR e catálogo organizado por temporada e gênero.
+- Player responsivo com múltiplos servidores e troca automática em caso de falha, pular abertura/créditos, Chromecast/AirPlay, perfis e comunidade ativa no [Telegram](https://t.me/kairoufilmes/6314) e [Discord](https://discord.gg/TZkEWCVZr6).
 - [Verificação de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
-
-### ▶️ [Eden](https://noeden.lol/animes)
-
-- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
-- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
 
 #### ▶️ [AnimesIce](https://animesice.app)
 
