@@ -5,11 +5,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 :::warning ⚠️ Aviso Rápido
 
 - ✔️ **Todos os links** disponíveis foram analisados e aprovados por contribuidores voluntários. No entanto, **sempre prossiga com cautela**.
-  - ⚠️ **Atenção:** Links confiáveis podem, ocasionalmente, se tornar perigosos, mesmo em fontes verificadas como a Megathread.
+- ⚠️ **Atenção:** Links confiáveis podem, ocasionalmente, se tornar perigosos, mesmo em fontes verificadas como a Megathread.
 - 🛡️ **Nosso compromisso:** Os colaboradores fazem o máximo para garantir sua segurança, mas é indispensável **navegar com cuidado**.
   :::
 
-  :::info ℹ️ Dicas Úteis
+:::info ℹ️ Dicas Úteis
 
 - 🚨 **Problemas de acesso?** Se algum site não carregar, tente mudar o seu DNS. Confira [opções de DNS aqui](https://www.privacyguides.org/en/dns/) e [um guia completo aqui](guias/dns.md).
 - 🌟 **Recomendações da Comunidade:** Links marcados com 🌟 são altamente recomendados pelos piratas veteranos.
@@ -287,7 +287,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Cliente do Jellyfin para gerenciar arquivos com rapidez e facilidade.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
-  
+‎ ‎
 _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**](outros/filmesmobile.md)_
  
 
