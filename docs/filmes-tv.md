@@ -7,13 +7,13 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - ✔️ **Todos os links** disponíveis foram analisados e aprovados por contribuidores voluntários. No entanto, **sempre prossiga com cautela**.
 - ⚠️ **Atenção:** Links confiáveis podem, ocasionalmente, se tornar perigosos, mesmo em fontes verificadas como a Megathread.
 - 🛡️ **Nosso compromisso:** Os colaboradores fazem o máximo para garantir sua segurança, mas é indispensável **navegar com cuidado**.
-  :::
+:::
 
 :::info ℹ️ Dicas Úteis
 
 - 🚨 **Problemas de acesso?** Se algum site não carregar, tente mudar o seu DNS. Confira [opções de DNS aqui](https://www.privacyguides.org/en/dns/) e [um guia completo aqui](guias/dns.md).
 - 🌟 **Recomendações da Comunidade:** Links marcados com 🌟 são altamente recomendados pelos piratas veteranos.
-  :::
+:::
 
 ## 🗣 Dublados
 
@@ -52,11 +52,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Assista as melhores séries gratuitamente sem a necessidade de cadastro. Praticamente zero buffering.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/seuseriados.com/)
 
-### 🌟 [Eden](https://noeden.lol/)
+### 🌟 [Kairou](https://kairou.space/)
 
-- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
-- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+- Plataforma brasileira com meses no ar e comunidade ativa (+1.700 membros no [Telegram](https://t.me/kairoufilmes/6314)) para assistir filmes, séries e animes em alta definição (1080p gratuito e 4K opcional), dublado e legendado.
+- Multi-servidores com failover automático, player próprio leve, pular abertura/créditos, perfis sincronizáveis, Chromecast/AirPlay, apps nativos (Android/TV) e interface limpa sem popups no catálogo.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
@@ -74,11 +74,6 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Clássicos preservados do Cinema e da TV para baixar pelo MEGA ou Terabox.
 - Ajude o site a se manter ativo doando ou sendo membro VIP.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/memoriadatv.com/) / [2](https://www.urlvoid.com/scan/clubehd.com/)
-
-### ▶️ [Kairou](https://kairou.space/)
-
-- Player veloz com múltiplos servidores HLS, suporte a Google Cast, AirPlay, gestos touch em mobile e interface moderna e limpa sem anúncios invasivos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
 ### ▶️ [NetCine](https://netcinex.si/)
 
@@ -124,11 +119,11 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Possui reprodução automática, seletor de tema e player próprio integrado, esportes ao vivo, lista de favoritos sincronizável, opção de desativar anúncios nas configurações e continuar assistindo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/bcine.ru/)
 
-### 🌟 [Eden](https://noeden.lol/)
+### 🌟 [Kairou](https://kairou.space/)
 
-- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
-- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+- Streaming em alta definição (1080p gratuito e 4K opcional) com áudio original e legendas em português sincronizáveis, múltiplos servidores com troca automática no player e suporte a upload de legendas (`.srt`/`.vtt`).
+- Interface moderna e responsiva para PC, celular e Smart TVs, perfis, pular abertura/créditos, Chromecast/AirPlay e comunidade ativa no [Telegram](https://t.me/kairoufilmes/6314).
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/kairou.space/)
 
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
@@ -181,7 +176,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Vasto compêndio de filmes e episódios na mais altíssima qualidade visual e sonora.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/pressplay.top/)
 
-### ▶️ [Rive](https://rivestream.xyz/) 
+### ▶️ [Rive](https://rivestream.xyz/)
 
 - Você pode assistir a todos os vídeos de graça, de forma rápida e incrível, sem precisar fazer login ou se registrar.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/rivestream.xyz/)
@@ -236,7 +231,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Playlists .M3U de emissoras abertas e livres de copyright do [Brasil](https://github.com/Free-TV/IPTV/blob/master/lists/brazil.md) e do restante do mundo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
-  
+
 ### 🔗 [Iptv-Brasil-2025](https://github.com/Ramys/Iptv-Brasil-2023)
 
 - Agregação em massa de listas de IPTV gratuitas.
@@ -263,7 +258,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/upnovelas.com/) / [2](https://www.urlvoid.com/scan/noveflix.online/)
 
-  
+
 ## 📱 Celular
 
 
@@ -292,9 +287,9 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Cliente do Jellyfin para gerenciar arquivos com rapidez e facilidade.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
-‎ ‎ 
+ 
 _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**](outros/filmesmobile.md)_
-‎ 
+
 
 ## 🧲 Torrent/P2P
 
@@ -306,7 +301,7 @@ _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**]
 
 ### 🌟 [Rede Torrent](https://redetorrent.com/)
 
-- Um site agradável, com links rápidos. O melhor site em termos de qualidade audiovisual no Brasil. 
+- Um site agradável, com links rápidos. O melhor site em termos de qualidade audiovisual no Brasil.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/redetorrent.com/)
 
 ### 🌟 [BluDV](https://bludv1.xyz/)
