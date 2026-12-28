@@ -5,15 +5,15 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 :::warning ⚠️ Aviso Rápido
 
 - ✔️ **Todos os links** disponíveis foram analisados e aprovados por contribuidores voluntários. No entanto, **sempre prossiga com cautela**.
-- ⚠️ **Atenção:** Links confiáveis podem, ocasionalmente, se tornar perigosos, mesmo em fontes verificadas como a Megathread.
+  - ⚠️ **Atenção:** Links confiáveis podem, ocasionalmente, se tornar perigosos, mesmo em fontes verificadas como a Megathread.
 - 🛡️ **Nosso compromisso:** Os colaboradores fazem o máximo para garantir sua segurança, mas é indispensável **navegar com cuidado**.
-:::
+  :::
 
-:::info ℹ️ Dicas Úteis
+  :::info ℹ️ Dicas Úteis
 
 - 🚨 **Problemas de acesso?** Se algum site não carregar, tente mudar o seu DNS. Confira [opções de DNS aqui](https://www.privacyguides.org/en/dns/) e [um guia completo aqui](guias/dns.md).
 - 🌟 **Recomendações da Comunidade:** Links marcados com 🌟 são altamente recomendados pelos piratas veteranos.
-:::
+  :::
 
 ## 🗣 Dublados
 
@@ -176,7 +176,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Vasto compêndio de filmes e episódios na mais altíssima qualidade visual e sonora.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/pressplay.top/)
 
-### ▶️ [Rive](https://rivestream.xyz/)
+### ▶️ [Rive](https://rivestream.xyz/) 
 
 - Você pode assistir a todos os vídeos de graça, de forma rápida e incrível, sem precisar fazer login ou se registrar.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/rivestream.xyz/)
@@ -231,7 +231,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Playlists .M3U de emissoras abertas e livres de copyright do [Brasil](https://github.com/Free-TV/IPTV/blob/master/lists/brazil.md) e do restante do mundo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
-
+  
 ### 🔗 [Iptv-Brasil-2025](https://github.com/Ramys/Iptv-Brasil-2023)
 
 - Agregação em massa de listas de IPTV gratuitas.
@@ -258,7 +258,7 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/upnovelas.com/) / [2](https://www.urlvoid.com/scan/noveflix.online/)
 
-
+  
 ## 📱 Celular
 
 
@@ -287,9 +287,9 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Cliente do Jellyfin para gerenciar arquivos com rapidez e facilidade.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
- 
+  
 _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**](outros/filmesmobile.md)_
-
+ 
 
 ## 🧲 Torrent/P2P
 
@@ -301,7 +301,7 @@ _[**➜ Outros apps para assistir filmes e séries podem ser encontrados aqui**]
 
 ### 🌟 [Rede Torrent](https://redetorrent.com/)
 
-- Um site agradável, com links rápidos. O melhor site em termos de qualidade audiovisual no Brasil.
+- Um site agradável, com links rápidos. O melhor site em termos de qualidade audiovisual no Brasil. 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/redetorrent.com/)
 
 ### 🌟 [BluDV](https://bludv1.xyz/)
