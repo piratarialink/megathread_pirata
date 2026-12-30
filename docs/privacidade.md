@@ -109,7 +109,7 @@ O Bitwarden é um gerenciador de senhas de código aberto e plataforma de segura
 
 O KeePassXC é um gerenciador de senhas de código aberto e local, projetado para armazenar e gerar senhas seguras de forma criptografada. Ele oferece recursos como a organização de senhas em um banco de dados protegido por senha mestra, autenticação de dois fatores e a capacidade de sincronização de banco de dados entre dispositivos. O KeePassXC é altamente personalizável e suporta uma variedade de recursos adicionais, como anexos de arquivos e campos personalizados.
 
-:::info Para integração com o navegador recomendamos a extensão [Tusk](https://tusk.subdavis.com/) do Brandon Davis
+:::tip Para integração com o navegador recomendamos a extensão [Tusk](https://tusk.subdavis.com/) do Brandon Davis
 :::
 
 ## VPN
