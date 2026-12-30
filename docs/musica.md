@@ -61,7 +61,7 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 
 ### 🔗 [AudioFetcher](https://audiofetcher.com/)
 
-- Conversor de YouTube para MP3 e MP4, sem anúncios, com opções de áudio original em Opus e M4A. MP3 grátis até 60 minutos por item, sem contagem diária fixa, sujeito a uso justo e capacidade.
+- Conversor de YouTube para MP3 e MP4, sem anúncios e sem cadastro, com opções de áudio original em Opus e M4A. Grátis: 10 músicas por dia (até 60 minutos cada) e 10 vídeos em MP4 por dia (até 40 minutos, até 1080p). Em dias movimentados a capacidade gratuita pode acabar; limites maiores são pagos.
 - [Resultados de Segurança da URL](https://www.urlvoid.com/scan/audiofetcher.com/)
 
 ### 🔗 [The Mod Archive](https://modarchive.org/)

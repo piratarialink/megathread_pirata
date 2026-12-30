@@ -320,8 +320,8 @@ Estes são sites que rastreiam os lançamentos da Scene. Eles servem estritament
 - 🌟 [**Cobalt**](https://cobalt.tools/) - Baixe vídeos/áudios do tiktok, reddit, twitter e outros sites. Se a instância principal não funcionar com o YouTube, você pode tentar outras instâncias (as marcadas em verde são as mais seguras): https://cobalt.directory/.
 - [9xbuddy](https://9xbuddy.com/) - Youtube / site para download de mídia de várias plataformas.
 - [calameodownload](https://calameodownload.com/) - Uma ferramenta online gratuita para baixar qualquer documento público do Calameo como imagens ou PDFs. Acesse o site com uma VPN.
-- [Cnvmp3](https://cnvmp3.com/) - Converta vídeos do YouTube para MP3 ou MP4 e baixe-os com este conversor rápido e gratuito do YouTube. O CnvMP3 é livre de anúncios, seguro e suporta qualidade de até 320 kbps.
-- [Ezmp3](https://ezmp3.co/) - EzMP3 é o conversor de YouTube para MP3 sem anúncios que permite converter vídeos de até 12 horas de duração. Você pode cortar o áudio e escolher uma taxa de bits de 64 kbps a 320 kbps.
+- [AudioFetcher](https://audiofetcher.com/pt-br/) - Converte vídeos do YouTube em MP3, M4A, Opus ou MP4, sem anúncios e sem cadastro. Grátis: 10 músicas por dia, de até 60 minutos cada.
+- [EzConv](https://ezconv.org/) (antigo EzMP3) - Conversor de YouTube para MP3 sem anúncios. Grátis para vídeos de até 4 horas; quem apoia o projeto converte até 12 horas. Você pode cortar o áudio e escolher uma taxa de bits de 64 kbps a 320 kbps.
 - [Convertidor.mx](https://www.convertidor.mx/pt-br/) - Conversor online grátis: MP4 para MP3 - está em fase inicial ainda, então para extrair áudio em 320kbps do YouTube e TikTok, cole o vídeo que você baixou de outra plataforma.
 
 ## ► Seedboxes
