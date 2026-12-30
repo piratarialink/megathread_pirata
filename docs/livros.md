@@ -102,21 +102,11 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ## 💥 Gibis
 
-### 🌟 [GetComics](https://getcomics.org/)
-
-- Website gringo com ótimo acervo de HQs para download em CBZ e CBR.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/getcomics.org/)
-
-### 🌟 [WinxClubMagazinesBr](https://winxclubmagazinesbr.blogspot.com/)
+### 🌟 [WC Mag e Variedades](https://winxclubmagazinesbr.blogspot.com/)
 
 - WinxClub é um blog do blogspot com um acervo **gigantesco** de gibis de Turma da Mônica e Turma da Mônica Jovem.
 - Leitura online e download em PDF disponivel no Mega e Mediafire.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/winxclubmagazinesbr.blogspot.com/)
-
-### 🌟 [BatCave](https://batcave.biz/)
-
-- Acervo gringo enorme de quadrinhos para leitura online.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/batcave.biz/)
 
 ### 🔗 [Darkseid Club](https://site.ds-club.net/)  • Necessário Cadastrar-se
 
@@ -129,6 +119,16 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 - KuroScan é uma Scan especializada nas HQs de Julia Kendall.
 - Downloads disponíveis no MediaFire e Mega. Não baixar do 4shared.
 - [Resultados de Segurança da URL](https://www.urlvoid.com/scan/kuroscan.blogspot.com/)
+
+### 🔗 [BatCave](https://batcave.biz/)
+
+- Acervo gringo com uma enorme quantidade de quadrinhos para leitura online.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/batcave.biz/)
+
+### 🔗 [GetComics](https://getcomics.org/)
+
+- Website gringo com ótimo acervo de HQs para download em CBZ e CBR.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/getcomics.org/)
 
 ### 🔗 [NdranghetaHQs](https://ndrangheta-br.blogspot.com/)
 
@@ -144,7 +144,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 - [Resultados de Segurança da URL](https://www.urlvoid.com/scan/tudohqemanga.com.br/)
 
-### 🔗 [SoQuadrinhos](https://site.soquadrinhos.com/)
+### 🔗 [Só Quadrinhos](https://site.soquadrinhos.com/)
 
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/site.soquadrinhos.com/)
 
@@ -189,7 +189,7 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 - Leitor e conversor de ebooks. Funciona com formatos diversos e tem integração com leitor de ebook (Kindle, Kobo, etc.)
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
-### 🔗 [DeDRM tools](https://github.com/apprenticeharper/DeDRM_tools) (Multiplataforma)
+### 🔗 [DeDRM tools](https://github.com/Satsuoni/DeDRM_tools) (Multiplataforma)
 
 - Plugin para o Calibre para remover DRM de livros comprados na Amazon ou Google Books.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
@@ -203,7 +203,6 @@ Livros, como quadrinhos e romances, são um meio de registro de informações qu
 
 ### 🌟 [AudioBook Bay](https://audiobookbay.lu/) / [2](https://audiobookbay.se/) • Necessário Cadastrar-se
 
-- Excelente coleção de audiolivros e compartilha muito conteúdo com o MyAnonamouse.
 - Para baixar sem uma conta, copie o hash de informações e cole-o no seu cliente de torrent. Exemplo: `magnet:?xt=urn:btih:INFOHASH`
 - Muda constantemente de domínio, para se manter atualizado confira o [subreddit oficial](https://www.reddit.com/r/AudioBookBay/)
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/audiobookbay.lu/) / [2](https://www.urlvoid.com/scan/audiobookbay.se/)

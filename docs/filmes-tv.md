@@ -52,6 +52,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - Assista as melhores séries gratuitamente sem a necessidade de cadastro. Praticamente zero buffering.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/seuseriados.com/)
 
+### 🌟 [Eden](https://noeden.lol/)
+
+- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
+- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
+
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
 - Streaming indexador, assista filmes, séries, animes e doramas. Tudo rápido, sem cadastro, com uma interface moderna e responsiva.
@@ -117,6 +123,12 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 
 - Possui reprodução automática, seletor de tema e player próprio integrado, esportes ao vivo, lista de favoritos sincronizável, opção de desativar anúncios nas configurações e continuar assistindo.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/bcine.ru/)
+
+### 🌟 [Eden](https://noeden.lol/)
+
+- Plataforma brasileira de streaming com filmes, séries e animes em alta definição, 1080p gratuito e 4K opcional.
+- Suporte a Chromecast/AirPlay, perfis, pular abertura e lista de favoritos.
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/noeden.lol/)
 
 ### ▶️ [YouFilm](https://www.youfilm.online)
 
