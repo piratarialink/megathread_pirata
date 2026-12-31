@@ -175,6 +175,12 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 - Downloader multiplataforma de músicas sem anúncios que não requer chaves API para funcionar.
 - [Resultados de Segurança da URL](https://www.urlvoid.com/scan/github.com/)
 
+
+### 🌟 [**Mystify**](https://github.com/Angelydapeely56/Mystify)
+
+- Um cliente Spotify rápido e nativo para Windows baseado em rust.
+- [Resultados de Segurança da URL](https://www.urlvoid.com/scan/github.com/)
+
 ### 🌟 [**Stacher**](https://stacher.io/)
 
 - Você pode modificar essa impressionante GUI para utilizar qualquer fork do YT-DLP e baixar tanto áudio quanto vídeo.
@@ -301,10 +307,10 @@ A música é a habilidade de organizar o som para produzir qualquer combinação
 - Um cliente nativo do YouTube Music para Android, com Spotify para sua biblioteca, playlists e recomendações.
 - [Resultados de segurança da URL](https://www.urlvoid.com/scan/melo.aarushsagar.com/)
 
-### 🌟 [**Orpheon**](https://github.com/kota-zo/Orpheon)
+### 🌟 [**Revera**](https://revera.caruno.wtf/carunodev/Revera)
 
 - Client de código aberto para o Spotify e Deezer no Android e na Android TV - antes conhecido como MySpoti.
-- [Resultados de segurança da URL](https://www.urlvoid.com/scan/github.com/)
+- [Resultados de segurança da URL](https://www.urlvoid.com/scan/revera.caruno.wtf/)
 
 ### 🌟 [**ArchiveTune**](https://archivetune.miuka.moe/)
 
