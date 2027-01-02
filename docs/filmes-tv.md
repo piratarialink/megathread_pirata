@@ -15,6 +15,36 @@ Filmes e TV são obras de arte visual que empregam imagens em movimento para imi
 - 🌟 **Recomendações da Comunidade:** Links marcados com 🌟 são altamente recomendados pelos piratas veteranos.
   :::
 
+### 🎬 ➜ Nuvio
+
+O Nuvio é um hub de mídia de código aberto que vem ganhando espaço entre os entusiastas brasileiros. Um projeto que também se destaca pela comunidade que se formou ao seu redor.
+
+### 🌟 [Nuvio — GitHub Oficial](https://github.com/NuvioMedia?utm_source=chatgpt.com)
+
+* Acompanhe o desenvolvimento e as novidades do projeto.
+
+* Conheça seus repositórios e recursos.
+
+### 🇧🇷 Comunidade Brasileira
+
+### 🌟 [Nuvio Brasil — Reddit](https://www.reddit.com/r/nuvioptbr/?utm_source=chatgpt.com)
+
+* Um espaço dedicado aos usuários brasileiros do Nuvio.
+
+* Compartilhamento de configurações, addons, tutoriais e descobertas.
+
+* Discussões, sugestões e ajuda entre os próprios usuários.
+
+### 💬 [StreamVio — Discord](https://discord.gg/streamvio?utm_source=chatgpt.com)
+
+* Comunidade para conversar e trocar experiências.
+
+* Ajuda, suporte e discussões sobre o Nuvio e o universo do streaming.
+
+* Um ponto de encontro para entusiastas que gostam de explorar, configurar e compartilhar novidades.
+
+🇧🇷 O Reddit e o Discord são parte importante desse ecossistema: comunidades onde o conhecimento é compartilhado, novas ideias surgem e usuários brasileiros ajudam a construir uma experiência cada vez melhor para todos.
+
 ## 🗣 Dublados
 
 ### 🌟 [Rede Canais](https://redecanais.by/) / [2](https://redecanais.fm/) / [3](https://redecanais.cool/)
